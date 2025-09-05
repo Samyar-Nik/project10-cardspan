@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.show {
+  height: 250px;
+}
+.hide {
+  height: 100px;
+}

@@ -1,0 +1,23 @@
+{
+  "name": "project10-cardspan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samyar-Nik/project10-cardspan.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Samyar-Nik/project10-cardspan/issues"
+  },
+  "homepage": "https://github.com/Samyar-Nik/project10-cardspan#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}
